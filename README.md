@@ -1,77 +1,136 @@
-# 👋 Hello, I'm Calvin Muchenyura!
+# 👋 Hi, I'm Calvin Muchenyura
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Software+Developer+%F0%9F%92%BB;Network+Engineer+%F0%9F%8C%90;Building+Innovative+Solutions!;Code.+Learn.+Innovate.+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=700\&lines=Welcome+to+my+GitHub+Profile!;Software+Developer+%F0%9F%92%BB;Network+Engineer+%F0%9F%8C%90;Building+Innovative+Solutions!;Code.+Learn.+Innovate.+Repeat)."/>
-\</p>
+<div align="center">
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=wave&color=0:007CF0,100:00DFD8&height=120&section=header&text=CALVIN%20MUCHENYURA&fontSize=30&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=wave\&color=0:007CF0,100:00DFD8\&height=120\&section=header\&text=CALVIN%20MUCHENYURA\&fontSize=30\&fontColor=ffffff\&animation=fadeIn)" width="100%"/> \</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=00C7FF&center=true&vCenter=true&width=750&lines=Network+Engineer+%7C+Software+Engineer;Building+Solutions+Through+Code;Exploring+Machine+Learning+%26+AI;Database+Management+%26+Data+Warehousing;Always+Learning.+Always+Building." alt="Animated introduction" />
 
-## 🚀 About Me
-
-I'm **Calvin Muchenyura**, a passionate Software Developer and Network Engineer who enjoys transforming ideas into practical technology solutions.
-
-I have a strong interest in software development, web technologies, database systems and computer networking.
-
-- 💻 Building software applications and web solutions.
-- 🌐 Exploring networking and infrastructure technologies.
-- 🗄️ Working with databases and SQL.
-- 🧠 Passionate about problem-solving and technology.
-- 🚀 Constantly learning and improving my technical skills.
-
-## 🛠️ My Technical Skills
-
-### Programming Languages
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=c,cpp,java,js,php](https://skillicons.dev/icons?i=c,cpp,java,js,php)" /> \</p>
-
-### Web Development
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,react,js](https://skillicons.dev/icons?i=html,css,react,js)" /> \</p>
-
-### Databases
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite](https://skillicons.dev/icons?i=mysql,postgres,sqlite)" /> \</p>
-
-### Development Tools
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" /> \</p>
-
-### 🌐 Networking
-
-- Computer Networking
-- Network Configuration
-- Network Administration
-- Network Troubleshooting
-- Network Infrastructure
-
-## 📊 GitHub Analytics
-
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
-
-## 🔥 Contribution Streak
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)"/>
-\</p>
-
-## 🎯 What I'm Working Towards
-
-- Building innovative software projects.
-- Becoming a stronger full-stack developer.
-- Improving my networking and infrastructure skills.
-- Exploring cybersecurity and emerging technologies.
-- Contributing to open-source projects.
-
-## 🤝 Let's Connect
-
-\<p align="center">   \<a href="mailto\:muchenyuracalvin292\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Keep+Building.+Keep+Innovating.;See+you+in+the+next+repository](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&pause=1000\&color=00BFFF\&center=true\&vCenter=true\&width=600\&lines=Thanks+for+visiting+my+profile!;Keep+Building.+Keep+Innovating.;See+you+in+the+next+repository)!"/>
-\</p>
+## 🚀 About Me
 
-\<p align="center">
-&#x20; \*\*💻 Code | 🌐 Connect | 🚀 Innovate\*\*
-\</p>
+I'm a technology enthusiast passionate about **Network Engineering, Software Development, Data Engineering, and Machine Learning**.
+
+I enjoy designing, developing, and managing technology solutions that solve real-world problems. My interests span from building software applications and managing databases to understanding network infrastructure and exploring intelligent systems.
+
+- 🌐 Interested in **Computer Networks, Network Infrastructure & Network Security**
+- 💻 Passionate about **Software Engineering & Full-Stack Development**
+- 🤖 Exploring **Machine Learning, Artificial Intelligence & Data Science**
+- 🗄️ Interested in **Database Management Systems & Data Warehousing**
+- 📊 Exploring **Data Analytics, ETL Processes & Business Intelligence**
+- ⚙️ Interested in **System Design, Algorithms & Software Architecture**
+- 🌱 Continuously learning, experimenting and building projects.
+
+---
+
+## 🛠️ Programming Languages & Technologies
+
+### 💻 Programming Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=php,java,cpp,c,python,javascript,react,html,css" />
+</p>
+
+### 🌐 Networking & Infrastructure
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,git,github" />
+</p>
+
+**Areas of interest:**
+- Computer Networking
+- TCP/IP, DNS, DHCP & HTTP/HTTPS
+- Routing and Switching
+- Network Troubleshooting
+- Network Security
+- Linux Administration
+- Client-Server Architecture
+
+### 🗄️ Databases & Data Engineering
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" />
+</p>
+
+**Areas of interest:**
+- SQL & Database Management
+- Database Design and Normalization
+- Data Warehousing
+- ETL (Extract, Transform, Load)
+- Data Modelling
+- Query Optimization
+- Data Integration
+
+### 🤖 Machine Learning & Data Science
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+</p>
+
+**Areas of interest:**
+- Machine Learning Algorithms
+- Supervised & Unsupervised Learning
+- Data Preprocessing
+- Model Evaluation
+- Predictive Analytics
+- Data Visualization
+
+### ⚙️ Software Engineering
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- REST APIs
+- Frontend & Backend Development
+- Software Testing & Debugging
+- Version Control with Git
+- Responsive Web Design
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=muchenyuracalvin892-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muchenyuracalvin892-dev&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=muchenyuracalvin892-dev&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- Building modern web applications using React and JavaScript.
+- Strengthening my knowledge of network engineering and infrastructure.
+- Exploring machine learning with Python.
+- Improving database architecture and management skills.
+- Learning data warehousing and data engineering concepts.
+- Developing scalable and efficient software solutions.
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/muchenyuracalvin892-dev">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Technology is best when it brings people and ideas together."
+
+<img src="https://komarev.com/ghpvc/?username=muchenyuracalvin892-dev&label=Profile%20Views&color=00C7FF&style=flat" />
+
+**Thanks for visiting my profile! 🚀**
+
+</div>
