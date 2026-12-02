@@ -8,7 +8,7 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I'm a technology enthusiast passionate about **Network Engineering, Software Development, Data Engineering, and Machine Learning**.
 
